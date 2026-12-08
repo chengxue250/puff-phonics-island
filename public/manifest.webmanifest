@@ -1,0 +1,31 @@
+{
+  "name": "泡泡自然拼读岛 · Puff Phonics",
+  "short_name": "泡泡拼读",
+  "description": "专为 4-6 岁儿童设计的全量 44 音素动态口型与自然拼读互动绘本 PWA 应用",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FFF8EE",
+  "theme_color": "#FF8A3D",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
